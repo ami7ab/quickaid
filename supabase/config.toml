@@ -1,0 +1,11 @@
+[functions.delete-account]
+enabled = true
+verify_jwt = false
+import_map = "./functions/delete-account/deno.json"
+entrypoint = "./functions/delete-account/index.ts"
+
+[functions.send-sos-push]
+enabled = true
+verify_jwt = false
+import_map = "./functions/send-sos-push/deno.json"
+entrypoint = "./functions/send-sos-push/index.ts"
